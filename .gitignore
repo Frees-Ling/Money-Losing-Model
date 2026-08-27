@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+
+# 训练数据（原始样本数据，可重新采集，不纳入版本控制）
+data/
+
+# 训练输出与中间产物（日志、报告、checkpoint 历史）
+out/
+
+# 模型文件（统一集中存放于本地 models/ 专用文件夹，不纳入版本控制）
+models/
+model_release/
+*.pth
+*.pt
+*.ckpt
+*.onnx
